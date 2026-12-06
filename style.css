@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  background-color: #000000;
+  color: #04f5e1;
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.2;
+}
+
+header {
+  padding: 24px;
+  border-bottom: 4px solid #0e9c93;
+}
+
+main {
+  max-width: 800px;
+  padding: 0 24px 32px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.photo {
+  width: 160px;
+  border-radius: 8px;
+}
+
+form {
+  max-width: 480px;
+}
+
+label,
+legend {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  display: block;
+  width: 100%;
+  font-size: 18px;
+  padding: 8px;
+  margin-bottom: 16px;
+  border: 2px solid #5b6472;
+  border-radius: 8px;
+}
+
+fieldset {
+  border: 2px solid #d6dbe4;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 0 0 16px;
+}
+
+fieldset label {
+  display: inline;
+  font-weight: 400;
+  margin-right: 16px;
+}
+
+.hint {
+  font-size: 16px;
+  color: #5b6472;
+  margin: -8px 0 16px;
+}
+
+.btn {
+  font-size: 18px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #16233f;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.btn:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #0e9c93;
+  outline-offset: 2px;
+}
+
+/* Error messages ON THE PAGE (Milestone 3), no JavaScript needed.
+   Each message stays hidden until its box is left empty or filled in wrong.
+   :user-invalid waits until the person has tried the box, or pressed Send. */
+.error {
+  display: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #b3261e;
+  margin: -8px 0 16px;
+}
+
+input:user-invalid + .error,
+textarea:user-invalid + .error,
+[aria-invalid="true"] + .error {
+  display: block;
+}
+
+input:user-invalid,
+textarea:user-invalid {
+  border-color: #b3261e;
+}
+/* (Week 8: your JavaScript sets aria-invalid="true", and the same rule shows its messages.) */

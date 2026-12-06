@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!-- DEV.140 · Week 5 · Lecture 10 · START: a contact form with 5 accessibility problems. We fix them together (slide 14). -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rosella Boggs | Contact Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Rosella Boggs</h1>
+  </header>
+  <main>
+    <section>
+      <h2>Contact Me</h2>
+      
+      <img class="photo" src="images/Snapchat-696885494.jpg"alt="Rose smiling">
+ <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required aria-describedby="name-error">
+        <p class="error" id="name-error">Please enter your name.</p>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required aria-describedby="email-error email-hint">
+        <p class="error" id="email-error">Please enter an email like name@example.com.</p>
+        <p class="hint" id="email-hint">I'll only use this to reply to you.</p>
+
+        <fieldset>
+          <legend>How should I reply?</legend>
+          <input type="radio" id="reply-email" name="reply" value="email" checked>
+          <label for="reply-email">Email</label>
+          <input type="radio" id="reply-phone" name="reply" value="phone">
+          <label for="reply-phone">Phone</label>
+        </fieldset>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required aria-describedby="message-error"></textarea>
+        <p class="error" id="message-error">Please write a message.</p>
+
+        <button type="submit" class="btn">Send</button>
+      </form>
+      </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Rosella Boggs</p>
+  </footer>
+</body>
+</html>
